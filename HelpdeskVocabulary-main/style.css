@@ -204,3 +204,38 @@ footer { margin-top: auto; background: #1e293b; padding: 20px; font-size: 14px; 
     #viColumn, #enColumn { gap: 24px; }
     .card { font-size: 18px; min-height: 65px; border-radius: 14px; }
 }
+/* ==========================================
+   BỘ LỌC CHỦ ĐỀ (CATEGORY SELECT)
+   ========================================== */
+.category-container {
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    font-size: 16px;
+    color: #cbd5e1;
+}
+
+#categorySelect {
+    background: #1e293b;
+    color: #60a5fa;
+    border: 2px solid #334155;
+    padding: 8px 16px;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: 600;
+    outline: none;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+#categorySelect:focus, #categorySelect:hover {
+    border-color: #3b82f6;
+    box-shadow: 0 0 8px rgba(59, 130, 246, 0.3);
+}
+
+#categorySelect option {
+    background: #1e293b;
+    color: white;
+}
